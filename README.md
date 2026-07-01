@@ -1,3 +1,7 @@
+
+[Employee_salary_prediction_system.ipynb](https://github.com/user-attachments/files/29529948/Employee_salary_prediction_system.ipynb)
+
+[employee_salary_dataset.csv](https://github.com/user-attachments/files/29529891/employee_salary_dataset.csv)
 # Employee-Salary-Prediction-System
 A Machine Learning project that predicts employee salaries using regression algorithms based on employee skills, experience, education, and job-related attributes.
 # Employee Salary Prediction System Using Machine Learning
